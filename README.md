@@ -236,3 +236,11 @@ docs/HOOKING.md         как подбирать хуки
 
 Свой `labels.json` кладётся в `%LOCALAPPDATA%\VersionRollback\labels.json` и
 важнее встроенного: `{ "1091500": { "2_31_old": "2.31 — до Phantom Liberty" } }`.
+
+## Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Stintik-123/steam-version-rollback&type=Date&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Stintik-123/steam-version-rollback&type=Date" />
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Stintik-123/steam-version-rollback&type=Date" />
+</picture>
